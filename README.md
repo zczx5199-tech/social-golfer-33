@@ -1,7 +1,7 @@
 # 33 people, 8 rounds: reproducibility package
 
 Social Golfer Problem with adjacent group sizes, v = 33. Each round has two groups of 4 and five groups of 5, and no two people are together twice.
-Version 1.1, 22 December 2026 (UTC). Version 1.0 was made earlier the same day; version 1.1 adds the author's hand check, HAND_CHECK.md and matching changes in the documents. Programs, logs and solutions are unchanged. Claude has not published or uploaded the package anywhere.
+Version 1.2, 22 December 2026. Version 1.1 was published by the author on Zenodo: https://doi.org/10.5281/zenodo.25516307. Version 1.2 adds the 32-person schedule derived from the 33-person one, a program that checks it, and matching changes in the documents. The programs, logs and solutions of version 1.1 are unchanged.
 
 ## Results
 
@@ -10,12 +10,19 @@ Version 1.1, 22 December 2026 (UTC). Version 1.0 was made earlier the same day; 
 3. The 16 solutions reported earlier are **one** solution up to relabelling (section 7).
 4. Computer-assisted: it is the only 8-round schedule, up to relabelling, with an automorphism of order 8. Whether other 8-round schedules exist is open here.
 
+## A second result: 32 people
+
+Person 33 is in a group of 5 in every round. Removing person 33 leaves 32 people in three groups of 4 and four groups of 5, again for 8 rounds with no pair repeated: `04_solutions/schedule_32_8rounds.csv`.
+
+8 is the maximum here too. A round uses 3 x 6 + 4 x 10 = 58 pairs, so 9 rounds would need 522, and only 32 x 31 / 2 = 496 exist. Miller, Valkov and Abel list 7 rounds for this case. Check: `python3 02_new_code/verify_32.py`, which must end with `VALID`.
+
 ## Status of the claims
 
 | claim | basis |
 |---|---|
 | the schedule is valid | proof checked by hand by the author, and two separate checking programs |
 | no more than 8 rounds | counting argument, checked by hand by the author |
+| the 32-person schedule is valid and 8 is the maximum | follows from the 33-person schedule by removing person 33; checked by program |
 | the 16 solutions are equivalent | explicit relabellings, each checkable |
 | only one schedule with an automorphism of order 8 | exhaustive search; the decisive case by two different programs, eight small cases by one |
 | no schedule with a Z8 or Q8 acting regularly on the rounds | exhaustive search by two different programs |
@@ -71,10 +78,6 @@ What may differ: times, node counts of `ex`, and whether step 3 prints 8 or 16 s
 
 `Z8:r0.2.0.0:p4.0.0.1` means: group Z8; numbers of round orbits of length 8, 4, 2, 1; numbers of people orbits of length 8, 4, 2, 1. For Q8 there are six orbit types, of lengths 8, 4, 2, 2, 2, 1. The programs number people 0 to 32.
 
-## Before you publish
+## Licence
 
-- Have a person who was not involved check the schedule and the proof of Theorem 1.
-- Check the literature and the challenge platform for an earlier 8-round schedule.
-- No licence is included. Choose one if you release the code.
-- `01_original_files/linked_computer_vm/ex` is a compiled Linux program. Leave it out of a public release if you prefer source only.
-- `original_cells_and_outputs.ipynb` shows the temporary folder paths of the virtual machine; nothing personal was found in it.
+The GitHub repository is released under the MIT licence; see LICENSE there. The Zenodo record states its own licence.
