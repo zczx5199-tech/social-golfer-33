@@ -10,6 +10,8 @@ NEW FILE, written by Claude from what is visible in the conversation. It is a fa
 - Provided the linked computer on which the solution was found.
 - Checked the schedule and the upper bound by hand, following the four steps in HAND_CHECK.md. The user reported in the chat on 21 December 2026, 23:24 local time, that all steps were done. Claude has not seen the notes.
 - Reported that the package had also been checked once with ChatGPT ("ChatGPT Astra"), with no problem found. Claude does not know what was checked or how. This is an AI check, not an independent human verification.
+- Reported on 22 December 2026 that ChatGPT had pointed out that removing person 33 gives an 8-round schedule for 32 people, and that ChatGPT had checked both schedules with the package, with a method of its own and with the checking program of solveopenproblems.com. Claude has not seen those checks. Claude confirmed the 32-person schedule with a separate program.
+- Published version 1.1 on Zenodo.
 - Requested this package, and in particular asked whether the 16 solutions are really different and for the exact restrictions of the failed searches. Those questions led to the corrections in PROVENANCE.md, section 7.
 - Decides on disclosure, publication and authorship, and takes responsibility for the published claims.
 

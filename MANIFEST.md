@@ -32,6 +32,7 @@ Labels are explained in PROVENANCE.md, section 1.
 | 02_new_code/compat/bits/stdc++.h | NEW |  | 5ec084cdd3c8150357567581cb77d03c084eacabc5465b2b343f5ef4330b7f42 |
 | 02_new_code/isomorphism.py | NEW |  | 223c918fe89113eb407123b5215fbecdc20d442155835d8c10ac379432dd4e37 |
 | 02_new_code/join44.cpp | NEW |  | 9daabce495d9387af7a042f5d4fbd60bf22f0b9b163831d1700fbd64f1ab9ada |
+| 02_new_code/verify_32.py | NEW |  | c27dfc2898e48f74f387a298eb6c9377788981eb3a44577c1cdcbd1177675ab7 |
 | 03_logs/comparison_original_record_vs_rerun.txt | NEW |  | 942cf8596a065491de07eb0126b5af966edb5580b7892b7a2f06c5610ff3ad47 |
 | 03_logs/environment_linked_computer.txt | NEW |  | 027418b30b12587d7f26ad075865e7084c94d96adf8df68d7f351cdd4a979683 |
 | 03_logs/rerun_Q8_all_actions_complete.log | RERUN |  | ffc85cad8a74312f7918740cf81671c7d532726ac6618182a40014184c81e28c |
@@ -47,14 +48,17 @@ Labels are explained in PROVENANCE.md, section 1.
 | 04_solutions/all_16_solutions.json | RERUN, reformatted |  | 2ad1fb40f67a55183d780af62b5fa7339004203f2d6abb9b205531afcc349de4 |
 | 04_solutions/all_16_solutions.txt | RERUN, reformatted |  | baa2837902ae9c953d208bd31fd9e99d4e6f11cdc6d61d855fb77dc6cf0077e0 |
 | 04_solutions/all_512_normalised_schedules.txt | RERUN output of a new program |  | 2ce923fdefd3e6312fda334e7d30ecf8d717d941e562eddc4de239f5465ba1bb |
+| 04_solutions/platform_32_3x4_4x5.json | NEW | people numbered 0 to 31 | 120cac2ac33ef83c663045fb8863ed9ac5e0d33a0be01078e27a2320d05582a7 |
+| 04_solutions/platform_33_2x4_5x5.json | NEW | same schedule, people numbered 0 to 32 | 5951702503f9ffd5cee90d62d6fc704ace09a2c4c5fc704ef1fe7b646245c76b |
+| 04_solutions/schedule_32_8rounds.csv | NEW | derived from the 33-person schedule | 2a9adb81a37149fe53b15f82a61fea054358f49dd891af471ea17c32e1420cbd |
 | 04_solutions/schedule_33_8rounds.csv | ORIGINAL (copy) |  | 7cce21d6f8f1e6ac159b129f539f953eb2cbe731cf7b5a59205e821635490212 |
 | 05_instances/Q8_rounds4+4.txt | NEW (extract of the original Z8.txt / Q8.txt) |  | dfd305810065a4e14c09e54f2364734856efb07235521c1f86064bfaedc4da6f |
 | 05_instances/Q8_rounds8.txt | NEW (extract of the original Z8.txt / Q8.txt) |  | 358a4c71d7c5c0143b97d093b32692cf54d7b7042f6e87f07ac0e429403b89fc |
 | 05_instances/Z8_rounds4+4.txt | NEW (extract of the original Z8.txt / Q8.txt) |  | 2908b1e99e8b23aa5affc0401e33f13125d8397bb05b542f0b9d0fe646b68351 |
 | 05_instances/Z8_rounds8.txt | NEW (extract of the original Z8.txt / Q8.txt) |  | cfba07c7f11c9d76c2931e88536307f0dc35c8576d8784d910b6a60a3890f926 |
-| CONTRIBUTIONS.md | NEW |  | 7e34b43f6a412e8ee67ff1bff0b56705910a8c91824fda4e59cdd4061aca499b |
+| CONTRIBUTIONS.md | NEW |  | b17d16180521ce9f49ce891fe4f639633e1624213c197af6fc71ed1bf3a3e774 |
 | HAND_CHECK.md | NEW |  | 64139135c4d2de9f4e58bcd794a2b879b8073c32f08565b81838ecfe3e17fe09 |
 | MATHEMATICS.md | NEW |  | 0f1bcd66729d5d2db3fa975f93a2fe86623870e7afd701ac2479ca16ed94252b |
-| PROVENANCE.md | NEW |  | 8764a4a4f663f631f6eca622298cb06a8dd1dd2bec6ba13f1e12e96b94f9d3aa |
-| README.md | NEW |  | 42420d5805b7633332c868fe4206589f811dbeb4e821fddae08d9bc551bb8790 |
+| PROVENANCE.md | NEW |  | cf12b021176253c01cdce2cda3ff1c7ce50c84b175c53540da6e42776fe0c589 |
+| README.md | NEW |  | 7c097422c4a220f51cfb00f79ab9aa5ac92d9785e2d002664a2fee78afea9fde |
 | run_all.sh | NEW |  | 12fb0a24694e997525a58ffee57f80c711e4e8b147ac1110d441c6996bb5cd9d |

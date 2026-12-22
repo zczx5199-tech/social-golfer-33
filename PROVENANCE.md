@@ -26,6 +26,8 @@ MANIFEST.md gives the label and SHA-256 of every file.
 | from 05:14 | This package, version 1.0: reruns, new programs, documents | 02, 03, 04, 05 |
 | 06:24 | The user reported that the hand check was complete | conversation only; the notes are not included and Claude has not seen them |
 | from 06:27 | Version 1.1: documents updated, HAND_CHECK.md added | MANIFEST.md |
+| 22 December | The user published version 1.1 on Zenodo | screenshot of the record in the chat |
+| 11:16 | The user passed on ChatGPT's observation about 32 people; version 1.2 made | `04_solutions/schedule_32_8rounds.csv`, `02_new_code/verify_32.py` |
 
 ## 3. Original parameters and seeds
 
