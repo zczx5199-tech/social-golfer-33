@@ -1,0 +1,20 @@
+TRANSCRIPT, NOT AN ORIGINAL FILE. The annealing trial of 2026-12-22 (about 04:50-04:51 UTC) printed to the chat's tool
+output only; nothing was written to disk. The text below was copied from the conversation when this package was made.
+The program is the original 01_original_files/cloud_container/sa.cpp. Each run was stopped by a 22 s wall-clock limit,
+so a rerun will not give the same histograms.
+
+build:    g++ -O3 -march=native sa.cpp -o sa
+commands: (for m in z4 z3a z3b z3c;     do ./sa $m 0.6 0.12 2e7 22 1; done) &
+          (for m in z21 z23 z25 none;   do ./sa $m 0.6 0.12 2e7 22 1; done); wait
+arguments: mode, start temperature 0.6, end temperature 0.12, 2e7 proposals per restart, 22 s, seed 1
+"best" / "hist" count excess covers of pair orbits (for mode none: excess meetings of pairs). 0 would be a solution.
+
+z4   ord 4, 2 base rounds, avail orbits 128, need 124   hist: 6:2 7:4 8:11 9:2
+z3a  ord 3, 2 base rounds, avail orbits 131, need 124   hist: 8:1 9:4 10:9 11:4
+z3b  ord 3, 2 base rounds, avail orbits 131, need 124   hist: 8:2 9:7 10:8 11:2
+z3c  ord 3, 2 base rounds, avail orbits 131, need 124   hist: 8:2 9:3 10:14
+z21  ord 2, 4 base rounds, avail orbits 256, need 248   hist: 16:2 17:8 18:5 19:3
+z23  ord 2, 4 base rounds, avail orbits 255, need 248   hist: 16:2 17:5 18:8 19:3
+z25  ord 2, 4 base rounds, avail orbits 252, need 248   hist: 16:1 17:2 18:4 19:10 20:2
+none ord 1, 8 base rounds, avail orbits 528, need 496   hist: 27:1 28:1 29:8 30:6 31:1 32:1 33:1
+(the "run k best b" progress lines are omitted here)

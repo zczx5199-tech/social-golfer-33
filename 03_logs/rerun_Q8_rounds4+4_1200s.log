@@ -1,0 +1,4 @@
+# RERUN (not the original log) started 2026-12-22T05:15:47Z
+# command: ./sg/ex repro/Q8_rounds4+4.txt 1200
+Q8:r0.2.0.0.0.0:p4.0.0.0.0.1 DONE sols 0 nodes 43951 maxd 6 cands 138880 rorb 2 time 2.1
+# finished 2026-12-22T05:15:49Z

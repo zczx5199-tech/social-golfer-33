@@ -1,0 +1,8 @@
+NEW FILE. Comparison of the original recorded output of the discovery cell with the rerun of the original binary.
+Original: 01_original_files/linked_computer_vm/original_cells_and_outputs.ipynb (its code kept only the last 6000 characters of output).
+Rerun:    03_logs/rerun_Z8_all_5s_original_binary.log
+Schedules surviving complete in the original record: 3 (a fragment of one more precedes them)
+Lines compared: 27
+The rerun ends with exactly this text before its summary line: True
+Original summary line: Z8:r0.2.0.0:p4.0.0.1 DONE sols 16 nodes 47375 maxd 8 cands 125056 rorb 2 time 2.5
+Rerun summary line:    Z8:r0.2.0.0:p4.0.0.1 DONE sols 16 nodes 47375 maxd 8 cands 125056 rorb 2 time 2.3

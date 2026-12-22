@@ -1,0 +1,17 @@
+Q8:r1.0.0.0.0.0:p4.0.0.0.0.1 DONE sols 0 nodes 808065 maxd 5 cands 144640 rorb 1 time 85.7
+Q8:r0.2.0.0.0.0:p4.0.0.0.0.1 DONE sols 0 nodes 175734 maxd 6 cands 138880 rorb 2 time 7.1
+Q8:r0.1.2.0.0.0:p4.0.0.0.0.1 DONE sols 0 nodes 2267 maxd 4 cands 92096 rorb 3 time 0.8
+Q8:r0.0.4.0.0.0:p4.0.0.0.0.1 DONE sols 0 nodes 267 maxd 5 cands 45312 rorb 4 time 0.1
+Q8:r0.1.1.1.0.0:p4.0.0.0.0.1 DONE sols 0 nodes 164 maxd 4 cands 92096 rorb 3 time 0.1
+Q8:r0.0.3.1.0.0:p4.0.0.0.0.1 DONE sols 0 nodes 53 maxd 5 cands 45312 rorb 4 time 0.1
+Q8:r0.0.2.2.0.0:p4.0.0.0.0.1 DONE sols 0 nodes 311 maxd 5 cands 45312 rorb 4 time 0.1
+Q8:r0.0.2.1.1.0:p4.0.0.0.0.1 DONE sols 0 nodes 325 maxd 5 cands 45312 rorb 4 time 0.1
+Q8:r0.1.1.0.0.2:p4.0.0.0.0.1 DONE sols 0 nodes 1 maxd 0 cands 80792 rorb 4 time 0.0
+Q8:r0.0.3.0.0.2:p4.0.0.0.0.1 DONE sols 0 nodes 1 maxd 0 cands 34008 rorb 5 time 0.0
+Q8:r0.0.2.1.0.2:p4.0.0.0.0.1 DONE sols 0 nodes 1 maxd 0 cands 34008 rorb 5 time 0.0
+Q8:r0.0.1.1.1.2:p4.0.0.0.0.1 DONE sols 0 nodes 1 maxd 0 cands 34008 rorb 5 time 0.1
+Q8:r0.1.0.0.0.4:p4.0.0.0.0.1 DONE sols 0 nodes 1 maxd 0 cands 69488 rorb 5 time 0.1
+Q8:r0.0.2.0.0.4:p4.0.0.0.0.1 DONE sols 0 nodes 1 maxd 0 cands 22704 rorb 6 time 0.1
+Q8:r0.0.1.1.0.4:p4.0.0.0.0.1 DONE sols 0 nodes 1 maxd 0 cands 22704 rorb 6 time 0.0
+Q8:r0.0.1.0.0.6:p4.0.0.0.0.1 DONE sols 0 nodes 1 maxd 0 cands 11400 rorb 7 time 0.1
+Q8:r0.0.0.0.0.8:p4.0.0.0.0.1 DONE sols 0 nodes 1 maxd 0 cands 96 rorb 8 time 0.1

@@ -1,0 +1,22 @@
+// NEW FILE. Stand-in for GCC's <bits/stdc++.h>, so the unmodified originals also build with clang/libc++.
+#pragma once
+#include <cstdio>
+#include <cstdlib>
+#include <cstdint>
+#include <cstring>
+#include <cmath>
+#include <string>
+#include <vector>
+#include <array>
+#include <map>
+#include <set>
+#include <unordered_map>
+#include <unordered_set>
+#include <algorithm>
+#include <numeric>
+#include <functional>
+#include <random>
+#include <chrono>
+#include <iostream>
+#include <fstream>
+#include <utility>
