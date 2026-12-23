@@ -80,4 +80,4 @@ What may differ: times, node counts of `ex`, and whether step 3 prints 8 or 16 s
 
 ## Licence
 
-The GitHub repository is released under the MIT licence; see LICENSE there. The Zenodo record states its own licence.
+The GitHub repository is released under the MIT licence; see LICENSE there. The Zenodo record states its own licence. Copyright (c) 2026 Terrance Ping Kwan Che
